@@ -1,5 +1,5 @@
 # Intent: find movies for a child by rating
-Author: <A> and <B>, for the customer proxy (a parent of an 8-year-old). Status: draft.
+Author: Cheewawit and Nanthakorn, for the customer proxy (a parent of an 8-year-old). Status: draft.
 
 ## Problem
 A parent choosing a movie for a child has to open each movie to see its rating.

@@ -1,5 +1,5 @@
 # Review of docs/ai/l3-draft.md
-Reviewers: 6810301003 and 6810301037. Checked against docs/intent/movie-filter.md and SMART.
+Reviewers: Cheewawit and Nanthakorn. Checked against docs/intent/movie-filter.md and SMART.
 
 | บรรทัดในร่าง | ปัญหา | ตัดสิน: แก้ ตัด หรือเก็บ |
 |---|---|---|
@@ -12,4 +12,4 @@ Reviewers: 6810301003 and 6810301037. Checked against docs/intent/movie-filter.m
 
 Kept: C-3 (line 135) and C-5 (line 137), because the draft itself marks them as concerns and does not present them as requirements.
 Counts: แก้ 3 ตัด 2 เก็บ 1
-Customer proxy: Teacher Damrongrits confirmed the three cards on 2026-11-28gi
+Customer proxy: Cheewawit confirmed the three cards on 2026-11-28
