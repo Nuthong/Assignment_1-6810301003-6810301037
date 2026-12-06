@@ -5,17 +5,16 @@ public final class StringCalculator {
 
     private StringCalculator() {}
 
-    /** Returns 0 for empty input, or the sum of one or two integers. */
+    /** Returns 0 for empty input, or the sum of comma-separated integers. */
     public static int add(String numbers) {
         if (numbers.isEmpty()) {
             return 0;
         }
 
-        String[] parts = numbers.split(",");
-        if (parts.length == 2) {
-            return Integer.parseInt(parts[0]) + Integer.parseInt(parts[1]);
+        int total = 0;
+        for (String part : numbers.split(",")) {
+            total += Integer.parseInt(part);
         }
-
-        return Integer.parseInt(numbers);
+        return total;
     }
 }
