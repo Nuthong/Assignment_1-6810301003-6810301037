@@ -12,9 +12,7 @@ import java.util.Objects;
  * The compact constructor establishes the invariant and the record keeps it, because every field is
  * final and of an immutable type.
  */
-
-public record Movie(String title, Rating rating,
-                    String description, LocalDate releaseDate)
+public record Movie(String title, Rating rating, String description, LocalDate releaseDate)
         implements Comparable<Movie> {
 
   /**
@@ -24,27 +22,25 @@ public record Movie(String title, Rating rating,
    * @throws IllegalArgumentException if title is blank, the release year is before 1930, or the
    *     rating is missing for a movie released on or after 1 November 1968
    */
-
-
-    public Movie {  // compact constructor
-        Objects.requireNonNull(title, "title");
-        Objects.requireNonNull(releaseDate, "releaseDate");
-        if (title.isBlank()) {
-            throw new IllegalArgumentException("title must not be blank");
-        }
-        if (releaseDate.getYear() < 1930) {
-            throw new IllegalArgumentException("release year must be 1930 or later");
-        }
-        title = title.strip();
-        description = description == null ? "" : description;
-        if (!ReleasePolicy.isAllowed(releaseDate, rating)) {
-            throw new IllegalArgumentException(
-                "rating is required for movies release on or after " + ReleasePolicy.MPAA_START);
-        }
+  public Movie { // compact constructor
+    Objects.requireNonNull(title, "title");
+    Objects.requireNonNull(releaseDate, "releaseDate");
+    if (title.isBlank()) {
+      throw new IllegalArgumentException("title must not be blank");
     }
-
-    @Override
-    public int compareTo(Movie other) {
-        return title.compareToIgnoreCase(other.title);
+    if (releaseDate.getYear() < 1930) {
+      throw new IllegalArgumentException("release year must be 1930 or later");
     }
+    title = title.strip();
+    description = description == null ? "" : description;
+    if (!ReleasePolicy.isAllowed(releaseDate, rating)) {
+      throw new IllegalArgumentException(
+              "rating is required for movies release on or after " + ReleasePolicy.MPAA_START);
+    }
+  }
+
+  @Override
+  public int compareTo(Movie other) {
+    return title.compareToIgnoreCase(other.title);
+  }
 }

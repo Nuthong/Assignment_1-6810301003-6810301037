@@ -5,7 +5,9 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import org.junit.jupiter.api.Test;
 
-/** String-calculator kata, grown one rule at a time (test first). */
+/**
+ * String-calculator kata, grown one rule at a time (test first).
+ */
 class StringCalculatorTest {
 
   @Test
