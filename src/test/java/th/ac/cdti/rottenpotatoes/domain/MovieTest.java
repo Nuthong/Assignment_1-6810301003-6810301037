@@ -72,12 +72,13 @@ class MovieTest {
 
     assertThat(movie.description()).isEmpty();
   }
+
   /** Release-year boundary of Movie as a table: the exception a release date causes, or null. */
   @ParameterizedTest(name = "released {0} -> {1}")
   @CsvSource(delimiter = '|', value = {
-          "1929-12-31 | java.lang.IllegalArgumentException: release year must be 1930 or later",
-          "1930-01-01 | null",
-          "1930-12-31 | null"
+      "1929-12-31 | java.lang.IllegalArgumentException: release year must be 1930 or later",
+      "1930-01-01 | null",
+      "1930-12-31 | null"
   })
   void releaseYearBoundary(LocalDate releaseDate, String outcome) {
     Throwable thrown = catchThrowable(() -> new Movie("Boundary", Rating.G, "", releaseDate));
