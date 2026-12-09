@@ -2,6 +2,7 @@ package th.ac.cdti.rottenpotatoes.domain;
 
 import java.util.Comparator;
 import java.util.List;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.TreeSet;
@@ -49,12 +50,13 @@ public final class MovieCatalog {
    *
    * @param rating the rating to match
    * @return the matching movies in title order
+   * @see #findByRating(Rating)
    */
   public List<Movie> byRating(Rating rating) {
     return movies.stream()
-            .filter(movie -> movie.rating() == rating)
-            .sorted()
-            .toList();
+        .filter(movie -> movie.rating() == rating)
+        .sorted()
+        .toList();
   }
 
   /**
@@ -64,9 +66,9 @@ public final class MovieCatalog {
    */
   public List<String> titlesSorted() {
     return movies.stream()
-            .sorted()
-            .map(Movie::title)
-            .toList();
+        .sorted()
+        .map(Movie::title)
+        .toList();
   }
 
   /**
@@ -77,9 +79,9 @@ public final class MovieCatalog {
    */
   public List<Movie> newestFirst(int limit) {
     return movies.stream()
-            .sorted(Comparator.comparing(Movie::releaseDate).reversed())
-            .limit(limit)
-            .toList();
+        .sorted(Comparator.comparing(Movie::releaseDate).reversed())
+        .limit(limit)
+        .toList();
   }
 
   /**
@@ -102,9 +104,13 @@ public final class MovieCatalog {
    * @param rating the rating to match
    * @return an unmodifiable list of the matching movies in catalogue order, empty when none
    * @throws NullPointerException if {@code rating} is {@code null}
+   * @see #byRating(Rating)
    */
   public List<Movie> findByRating(Rating rating) {
-    throw new UnsupportedOperationException("A1: not implemented yet, see the Javadoc contract");
+    Objects.requireNonNull(rating, "rating");
+    return movies.stream()
+        .filter(movie -> movie.rating() == rating)
+        .toList();
   }
 
   /**
@@ -115,7 +121,7 @@ public final class MovieCatalog {
    */
   public Optional<Movie> findByTitle(String title) {
     return movies.stream()
-            .filter(movie -> movie.title().equalsIgnoreCase(title))
-            .findFirst();
+        .filter(movie -> movie.title().equalsIgnoreCase(title))
+        .findFirst();
   }
 }
