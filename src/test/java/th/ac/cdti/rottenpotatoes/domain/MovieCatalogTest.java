@@ -61,7 +61,7 @@ class MovieCatalogTest {
         .hasMessage("duplicate title: ALADDIN");
 
     List<Movie> twiceAsFindByTitleSeesIt = List.of(
-        new Movie("\u0130nception", Rating.PG13, "", LocalDate.of(2010, 7, 16)), // dotted capital I
+        new Movie("İnception", Rating.PG13, "", LocalDate.of(2010, 7, 16)),
         new Movie("inception", Rating.PG13, "", LocalDate.of(2010, 7, 16)));
     assertThatThrownBy(() -> new MovieCatalog(twiceAsFindByTitleSeesIt))
         .isInstanceOf(IllegalArgumentException.class)
@@ -77,11 +77,32 @@ class MovieCatalogTest {
         .extracting(Movie::title)
         .containsExactly("The Terminator", "When Harry Met Sally");
   }
+  
+  @Test
+  void findByRatingKeepsCatalogOrder() {
+    assertThat(catalog.findByRating(Rating.PG13))
+        .extracting(Movie::title)
+        .containsExactly("The Help", "Chocolat");
+  }
 
   @Test
-  void findByRatingWithNullReturnsAllMovies() {
-    List<Movie> result = catalog.findByRating(null);
+  void findByRatingReturnsAnUnmodifiableList() {
+    List<Movie> result = catalog.findByRating(Rating.R);
+    Movie movie = result.getFirst();
 
-    assertThat(result).hasSize(5);
+    assertThatThrownBy(() -> result.add(movie))
+        .isInstanceOf(UnsupportedOperationException.class);
+  }
+
+  @Test
+  void findByRatingRejectsNullAndNamesTheParameter() {
+    assertThatThrownBy(() -> catalog.findByRating(null))
+        .isInstanceOf(NullPointerException.class)
+        .hasMessageContaining("rating");
+  }
+
+  @Test
+  void findByRatingReturnsAnEmptyListWhenNoMovieMatches() {
+    assertThat(catalog.findByRating(Rating.NC17)).isEmpty();
   }
 }
