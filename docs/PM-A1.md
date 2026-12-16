@@ -1,0 +1,51 @@
+# Assignment 1 — Iteration 0
+
+[GitHub Project — Assignment 1](https://github.com/users/nanthakornamphanan/projects/1/views/1) (private; access is managed by the board owner).
+
+## Product vision
+
+Rotten Potatoes helps movie viewers find titles in a catalog by rating, release date, and title so they can decide what to watch. This is the team's draft vision. Customer proxy feedback and approval are pending.
+
+## Story backlog
+
+Six user stories. Points and order are proposed estimates for team review. Each issue contains acceptance criteria and a storyboard reference.
+
+| Rank | Story | Points | Evidence and status |
+| ---: | --- | ---: | --- |
+| 1 | [US01 – Filter movies by rating](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/2) | 2 | A1 domain filtering merged. UI story acceptance pending. |
+| 2 | [US02 – Sort movies newest first](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/3) | 2 | Existing sorting feature and tests. Story acceptance pending. |
+| 3 | [US06 – Clear the rating filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/7) | 1 | Show all in L3 Lo-Fi. Implementation and acceptance pending. |
+| 4 | [US03 – Search by part of a movie title](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/4) | 3 | Proposed story. Customer proxy confirmation pending. |
+| 5 | [US04 – View movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5) | 2 | Proposed story. Customer proxy confirmation pending. |
+| 6 | [US05 – Filter movies by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | Proposed story. Customer proxy confirmation pending. |
+
+**Proposed scope:** 13 points. **Confirmed Velocity:** 0 points recorded pending evidence of customer acceptance and passing happy/sad CI scenarios. No due date is recorded until the team confirms the current submission deadline.
+
+## Responsibilities and evidence
+
+| Item | State / evidence |
+| --- | --- |
+| Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
+| Storyboards 01–06 | North is preparing the drawings. Add links to the final drawings when available. [Existing L3 filter Lo-Fi](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/lofi/rp-filter.jpg). |
+| Customer proxy | Record the date, evidence link and decision for each story here or in the issue. Confirmation and final acceptance are separate decisions. |
+| Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) are existing evidence. Add a third distinct feature with happy/sad scenarios and verify the CI result. |
+| Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
+| Cross-team review | Partner, date, review link and follow-up actions pending. Present the results in the next scheduled class. |
+| Project summary | Add the final summary and two actual sources plus AI-use disclosure in the repository README. |
+
+## Status rules
+
+Icebox → Backlog once the customer proxy confirms the story and the team estimates it. Started when development begins. Finished after code and tests pass. Delivered after merge and passing CI. Accepted after the customer proxy accepts the result. Count only accepted stories with passing happy/sad scenarios for Velocity.
+
+## Risk register
+
+| Risk | Probability | Impact | Mitigation |
+| --- | --- | --- | --- |
+| Customer proxy feedback arrives late | Medium | High | Ask for a decision on the six stories early and record which stories were confirmed. |
+| Storyboards and acceptance criteria diverge | Medium | Medium | Review the same US01–US06 IDs across drawings, Issues and tests. |
+| Third feature or CI is incomplete | Medium | High | Pick the third story early, add both scenarios, and verify the CI run before review. |
+| Cross-team review slips | Medium | High | Agree on a time and share the repo, board and storyboard links in advance. |
+
+## References and AI use
+
+Sources for this plan: Week 5 lecture and the instructor's updated six-story announcement; [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md); [L3 passport](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/L3.md). ChatGPT helped draft the PM tracking text, initial estimates and risk register. The team should verify them against its evidence before submission.
