@@ -27,7 +27,7 @@ Six user stories. Points and order are proposed estimates for team review. Each 
 | --- | --- |
 | Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
 | Storyboards 01–06 | North is preparing the drawings. Add links to the final drawings when available. [Existing L3 filter Lo-Fi](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/lofi/rp-filter.jpg). |
-| Customer proxy | Record the date, evidence link and decision for each story here or in the issue. Confirmation and final acceptance are separate decisions. |
+| Customer proxy | Our Assignment 1 pair serves as the customer proxy (Nuthong and nanthakornamphanan). Record which partner confirmed each story and its priority, the date, and an evidence link. Record final acceptance separately after reviewing the delivered story. |
 | Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) are existing evidence. Add a third distinct feature with happy/sad scenarios and verify the CI result. |
 | Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
 | Cross-team review | Partner, date, review link and follow-up actions pending. Present the results in the next scheduled class. |
