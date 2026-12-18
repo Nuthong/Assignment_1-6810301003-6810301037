@@ -15,15 +15,15 @@ Six user stories. Points are team estimates. Nuthong confirmed the backlog order
 | 1 | [US01 – Filter movies by rating](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/2) | 2 | A1 domain filtering merged. UI story acceptance pending. |
 | 2 | [US02 – Sort movies newest first](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/3) | 2 | Existing sorting feature and tests. Story acceptance pending. |
 | 3 | [US06 – Clear the rating filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/7) | 1 | Show all in L3 Lo-Fi. Implementation and acceptance pending. |
-| 4 | [US03 – Search by part of a movie title](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/4) | 3 | Requirements confirmed. Implementation owner pending. |
+| 4 | [US03 – Search by part of a movie title](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/4) | 3 | Requirements confirmed. See the team board for the assigned story owner. |
 | 5 | [US04 – View movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5) | 2 | Domain movie lookup scenarios merged in [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9). Customer proxy acceptance and UI navigation verification are pending. |
-| 6 | [US05 – Filter movies by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | Requirements confirmed. Implementation owner pending. |
+| 6 | [US05 – Filter movies by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | Requirements confirmed. See the team board for the assigned story owner. |
 
 **Proposed scope:** 13 points. **Confirmed Velocity:** 0 points recorded pending evidence of customer acceptance and passing happy/sad CI scenarios. No due date is recorded until the team confirms the current submission deadline.
 
 ## Kanban and ownership
 
-Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to track flow and [PM Backlog](https://github.com/users/Nuthong/projects/2/views/2) for issue owners, points and rank. All six cards are in Backlog after confirmation. Order: US01 → US02 → US06 → US03 → US04 → US05. US04 is assigned to nanthakornamphanan; the other issue owners are pending team agreement.
+Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to track flow and [PM Backlog](https://github.com/users/Nuthong/projects/2/views/2) for issue owners, points and rank. All six cards are in Backlog after confirmation. Order: US01 → US02 → US06 → US03 → US04 → US05. Story owners in GitHub Projects: Nuthong tracks US01, US02 and US05; nanthakornamphanan tracks US03, US04 and US06.
 
 | Work item | Owner / reviewer | Completion evidence |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to t
 
 | Item | State / evidence |
 | --- | --- |
-| Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
+| Story owner and due date | All six stories have an assignee on the team board. The submission deadline is pending confirmation. |
 | Storyboards 01–06 | North prepared the drawings. [All six images](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are on main and linked from Issues #2–#7. |
 | Customer proxy | Our Assignment 1 pair serves as the customer proxy (Nuthong and nanthakornamphanan). Nuthong confirmed the stories and rank on 2026-12-18. See issues #2–#7. Record final acceptance separately after reviewing the delivered story. |
 | Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) and [movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_details.feature) are on main. [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) merged with two passing checks. [Six Lo-Fi storyboards](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are linked from their respective issues. |
