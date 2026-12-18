@@ -1,6 +1,6 @@
 # Assignment 1 — Iteration 0
 
-[GitHub Project — Assignment 1](https://github.com/users/nanthakornamphanan/projects/1/views/1) (private; access is managed by the board owner).
+[GitHub Project — Assignment 1](https://github.com/users/Nuthong/projects/2/views/2) (team project).
 
 ## Product vision
 
@@ -16,7 +16,7 @@ Six user stories. Points and order are proposed estimates for team review. Each 
 | 2 | [US02 – Sort movies newest first](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/3) | 2 | Existing sorting feature and tests. Story acceptance pending. |
 | 3 | [US06 – Clear the rating filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/7) | 1 | Show all in L3 Lo-Fi. Implementation and acceptance pending. |
 | 4 | [US03 – Search by part of a movie title](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/4) | 3 | Proposed story. Customer proxy confirmation pending. |
-| 5 | [US04 – View movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5) | 2 | Proposed story. Customer proxy confirmation pending. |
+| 5 | [US04 – View movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5) | 2 | Domain movie lookup scenarios merged in [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9). Customer proxy acceptance and UI navigation verification are pending. |
 | 6 | [US05 – Filter movies by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | Proposed story. Customer proxy confirmation pending. |
 
 **Proposed scope:** 13 points. **Confirmed Velocity:** 0 points recorded pending evidence of customer acceptance and passing happy/sad CI scenarios. No due date is recorded until the team confirms the current submission deadline.
@@ -28,7 +28,7 @@ Six user stories. Points and order are proposed estimates for team review. Each 
 | Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
 | Storyboards 01–06 | North is preparing the drawings. Add links to the final drawings when available. [Existing L3 filter Lo-Fi](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/lofi/rp-filter.jpg). |
 | Customer proxy | Our Assignment 1 pair serves as the customer proxy (Nuthong and nanthakornamphanan). Record which partner confirmed each story and its priority, the date, and an evidence link. Record final acceptance separately after reviewing the delivered story. |
-| Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) are existing evidence. Add a third distinct feature with happy/sad scenarios and verify the CI result. |
+| Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) and [movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_details.feature) are on main. [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) merged with two passing checks. [Six Lo-Fi storyboards](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are linked from their respective issues. |
 | Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
 | Cross-team review | Partner, date, review link and follow-up actions pending. Present the results in the next scheduled class. |
 | Project summary | Add the final summary and two actual sources plus AI-use disclosure in the repository README. |
