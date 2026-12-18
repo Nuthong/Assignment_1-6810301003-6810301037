@@ -56,11 +56,13 @@ Proposed scoring for team review: likelihood and impact each use 1 (low), 2 (med
 
 | Risk | Likelihood | Impact | Score | Proposed owner | Mitigation / trigger |
 | --- | ---: | ---: | ---: | --- | --- |
-| Customer proxy confirmation is delayed | 3 | 3 | **9 — High** | Both partners | Confirmation recorded in issues #2–#7 on 2026-12-18. Track final acceptance separately. |
+| Final acceptance takes longer than planned | 2 | 3 | **6 — High** | Both partners | Review each delivered story against its acceptance criteria and record the decision in the issue. Only accepted stories count toward velocity. |
 | Cross-team review or presentation preparation slips | 2 | 3 | **6 — High** | Both partners | Agree on a review slot and share the repo, board, and storyboards before the meeting. |
 | CI regresses after a later change | 2 | 3 | **6 — High** | PR author and reviewer | Run verify and check the latest commit's CI before merging. PR #9 already passed. |
 | Storyboards and acceptance criteria diverge | 2 | 2 | **4 — Medium** | North and the pair | Compare each issue with its storyboard; record domain and UI coverage separately. |
 | A reviewer cannot access the board | 1 | 3 | **3 — Medium** | Nuthong | Ask the reviewer to open the linked team board before the review. |
+
+**Closed risk — late customer proxy confirmation.** Initial score: **9 (3 × 3)**. Nuthong confirmed all six stories and their order on 2026-12-18. The decision is recorded in [Issues #2–#7](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues). The initial score stays here as a historical record.
 
 ## References and AI use
 
