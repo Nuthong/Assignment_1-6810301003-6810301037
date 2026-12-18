@@ -4,11 +4,11 @@
 
 ## Product vision
 
-Rotten Potatoes helps movie viewers find titles in a catalog by rating, release date, and title so they can decide what to watch. This is the team's draft vision. Customer proxy feedback and approval are pending.
+Rotten Potatoes ช่วยให้คนดูเลือกหนังตามเรต ชื่อ และปีฉายได้ง่ายขึ้น คู่ของเรายังรอยืนยันเป้าหมายนี้ในบทบาท Customer Proxy
 
 ## Story backlog
 
-Six user stories. Points and order are proposed estimates for team review. Each issue contains acceptance criteria and a storyboard reference.
+ทีมมี 6 Stories แต่ละ Issue มีเกณฑ์รับงานและลิงก์ภาพ คะแนนและลำดับเป็นข้อเสนอของทีม
 
 | Rank | Story | Points | Evidence and status |
 | ---: | --- | ---: | --- |
@@ -29,21 +29,21 @@ Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to t
 | --- | --- | --- |
 | Six Lo-Fi storyboards and links | North prepared the drawings; pair checks the issue links. | Six storyboards on main and linked from issues #2–#7. |
 | US04 domain scenarios | Nuthong opened PR #9; pair reviews the evidence. | PR #9 merged and both checks passed. UI navigation and customer acceptance are separate. |
-| PM board and risk tracking | nanthakornamphanan coordinates; Nuthong reviews PR #10. | Six cards with estimates and rank; risk scores reviewed by the pair. |
+| PM board and risk tracking | nanthakornamphanan ดูแลบอร์ดและตารางความเสี่ยง Nuthong ตรวจ PR #10 แล้ว | บอร์ดมีครบ 6 การ์ดพร้อมคะแนนและลำดับ คะแนนความเสี่ยงเป็นค่าที่เสนอไว้ |
 | Customer proxy decisions | Nuthong and nanthakornamphanan. | Record who confirmed each story, when, what was agreed, and the evidence link. |
-| README and AI log | Proposed: Nuthong prepares; nanthakornamphanan reviews. | README links work and CI, includes references and records actual velocity. |
+| README and AI log | Nuthong เปิด PR #11 สำหรับสรุปงานและ AI log ซึ่งรวมเข้า main แล้ว | README links work and CI, includes references and records actual velocity. |
 | Cross-team review and presentation | Both partners; confirm who leads each part. | Review notes, follow-up actions, and presentation materials. |
 
 ## Responsibilities and evidence
 
 | Item | State / evidence |
 | --- | --- |
-| Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
+| Story owner and due date | ยังรอตกลงผู้รับผิดชอบและกำหนดส่งราย Story |
 | Storyboards 01–06 | North prepared the drawings. [All six images](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are on main and linked from Issues #2–#7. |
 | Customer proxy | Our Assignment 1 pair serves as the customer proxy (Nuthong and nanthakornamphanan). Record which partner confirmed each story and its priority, the date, and an evidence link. Record final acceptance separately after reviewing the delivered story. |
 | Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) and [movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_details.feature) are on main. [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) merged with two passing checks. [Six Lo-Fi storyboards](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are linked from their respective issues. |
 | Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
-| Cross-team review | Partner, date, review link and follow-up actions pending. Present the results in the next scheduled class. |
+| Cross-team review | ยังไม่มีผลรีวิวข้ามคู่ที่บันทึกใน repo |
 | Project summary | [Iteration 0 summary, references and AI-use disclosure](../README.md) |
 
 ## Status rules
@@ -52,7 +52,7 @@ Icebox → Backlog once the customer proxy confirms the story and the team estim
 
 ## Risk register
 
-Proposed scoring for team review: likelihood and impact each use 1 (low), 2 (medium), or 3 (high). Score = likelihood × impact. Scores 1–2 are low, 3–4 medium, and 6–9 high.
+ให้คะแนนโอกาสเกิดและผลกระทบอย่างละ 1–3 (ต่ำ ปานกลาง สูง) แล้วคูณกัน คะแนน 1–2 คือความเสี่ยงต่ำ 3–4 คือปานกลาง และ 6–9 คือสูง คะแนนในตารางเป็นข้อเสนอของทีม
 
 | Risk | Likelihood | Impact | Score | Proposed owner | Mitigation / trigger |
 | --- | ---: | ---: | ---: | --- | --- |
@@ -64,4 +64,4 @@ Proposed scoring for team review: likelihood and impact each use 1 (low), 2 (med
 
 ## References and AI use
 
-Sources for this plan: Week 5 lecture and the instructor's updated six-story announcement; [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md); [L3 passport](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/L3.md). ChatGPT helped draft the PM tracking text, initial estimates and risk register. The team should verify them against its evidence before submission.
+Sources for this plan: Week 5 lecture and the instructor's updated six-story announcement; [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md); [L3 passport](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/L3.md). ChatGPT ช่วยร่างแผน PM คะแนนตั้งต้น และตารางความเสี่ยง ดูรายละเอียดใน [AI log](AI_LOG.md)
