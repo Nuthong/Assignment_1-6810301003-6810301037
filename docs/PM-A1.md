@@ -44,7 +44,7 @@ Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to t
 | Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) and [movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_details.feature) are on main. [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) merged with two passing checks. [Six Lo-Fi storyboards](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are linked from their respective issues. |
 | Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
 | Cross-team review | Partner, date, review link and follow-up actions pending. Present the results in the next scheduled class. |
-| Project summary | Add the final summary and two actual sources plus AI-use disclosure in the repository README. |
+| Project summary | [Iteration 0 summary, references and AI-use disclosure](../README.md) |
 
 ## Status rules
 
