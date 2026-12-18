@@ -8,11 +8,11 @@
 
 Rotten Potatoes ช่วยผู้ชมเลือกภาพยนตร์จากเรต ชื่อ และปีฉาย โจทย์ตั้งต้นคือผู้ปกครองต้องเปิดดูหนังทีละเรื่องเพื่อหาเรตที่เหมาะกับลูก จึงเสนอให้กรองได้จากหน้ารายการ
 
-[โจทย์ตั้งต้นและคำถามสำหรับลูกค้า](docs/intent/movie-filter.md) เป็นร่างสำหรับหารือ การยืนยันความต้องการและลำดับงานจาก Customer Proxy ยังอยู่ระหว่างติดตาม
+[โจทย์ตั้งต้นและคำถามสำหรับลูกค้า](docs/intent/movie-filter.md) เป็นร่างสำหรับหารือ วันที่ 18 ธันวาคม 2026 Nuthong ยืนยัน Story ทั้ง 6 ข้อและลำดับเดิมในบทบาท Customer Proxy ทีมบันทึกผลไว้ใน Issues #2–#7
 
 ## User Stories และ Lo-Fi Storyboards
 
-แต่ละ Issue มีเกณฑ์ยอมรับและตัวอย่างผลที่คาดหวัง คอลัมน์ Points และ Rank เป็นค่าที่เสนอให้ทบทวนร่วมกัน
+แต่ละ Issue มีเกณฑ์ยอมรับและตัวอย่างผลที่คาดหวัง Points เป็นค่าประเมินของทีม ส่วน Rank เป็นลำดับที่ Customer Proxy ยืนยันแล้ว
 
 | Story และ Acceptance Criteria | Points | Rank | Storyboard |
 |---|---:|---:|---|
@@ -23,13 +23,16 @@ Rotten Potatoes ช่วยผู้ชมเลือกภาพยนตร�
 | [US05 – Filter by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | 6 | [ภาพ US05](docs/lofi/rp-filter-year.jpg) |
 | [US06 – Clear rating filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/7) | 1 | 3 | [ภาพ US06](docs/lofi/rp-clear-filter.jpg) |
 
-ขอบเขตที่เสนอรวม 13 points ห้าอันดับแรกคือ US01 → US02 → US06 → US03 → US04 รวม 10 points
+งานทั้ง 6 ข้อประเมินรวม 13 points ห้าอันดับแรกคือ US01 → US02 → US06 → US03 → US04 รวม 10 points
 
 **Confirmed Velocity:** 0 points
 
 นับเฉพาะ Story ที่ Customer Proxy ตรวจรับเป็น Accepted และผ่านทั้ง Happy Path และ Sad Path ใน CI แล้วเท่านั้น
 
 ## แผนและความเสี่ยง
+
+- **nanthakornamphanan (ไบร์ท)** ดูแลบอร์ดและความเสี่ยง และรับทำ Feature ที่ 3 (US04)
+- **Nuthong (นอร์ท)** ทำภาพ Lo-Fi เปิด PR #9 สำหรับ US04 และยืนยัน Story กับลำดับงานในบทบาท Customer Proxy
 
 - [PM Backlog](https://github.com/users/Nuthong/projects/2/views/2) และ [Project Board](https://github.com/users/Nuthong/projects/2/views/1) เปิดสำหรับผู้ที่เจ้าของ Project ให้สิทธิ์
 - [แผนงานและ Risk Register](docs/PM-A1.md)
