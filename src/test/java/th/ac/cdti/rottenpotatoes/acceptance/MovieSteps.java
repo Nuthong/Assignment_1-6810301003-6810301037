@@ -8,6 +8,7 @@ import io.cucumber.java.en.When;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 import th.ac.cdti.rottenpotatoes.domain.Movie;
 import th.ac.cdti.rottenpotatoes.domain.MovieCatalog;
 import th.ac.cdti.rottenpotatoes.domain.Rating;
@@ -17,6 +18,7 @@ public class MovieSteps {
 
   private final List<Movie> movies = new ArrayList<>();
   private List<String> shown;
+  private Optional<Movie> foundMovie;
 
   @Given("a movie {string} rated {string} released in {int} is in the catalog")
   public void addMovieToTheCatalog(String title, String label, int year) {
@@ -67,5 +69,25 @@ public class MovieSteps {
   @Then("I should see no movies")
   public void shouldSeeNoMovies() {
     assertThat(shown).isEmpty();
+  }
+
+  @When("I look up the movie {string} by title")
+  public void lookUpMovieByTitle(String title) {
+    foundMovie = new MovieCatalog(movies).findByTitle(title);
+  }
+
+  /** Checks the title, rating and release year of the movie found by the lookup step. */
+  @Then("the movie details should show {string} rated {string} released in {int}")
+  public void shouldSeeMovieDetails(String title, String rating, int year) {
+    assertThat(foundMovie).hasValueSatisfying(movie -> {
+      assertThat(movie.title()).isEqualTo(title);
+      assertThat(movie.rating()).isEqualTo(Rating.fromLabel(rating));
+      assertThat(movie.releaseDate().getYear()).isEqualTo(year);
+    });
+  }
+
+  @Then("no movie details should be found")
+  public void shouldFindNoMovieDetails() {
+    assertThat(foundMovie).isEmpty();
   }
 }
