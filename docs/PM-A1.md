@@ -21,12 +21,25 @@ Six user stories. Points and order are proposed estimates for team review. Each 
 
 **Proposed scope:** 13 points. **Confirmed Velocity:** 0 points recorded pending evidence of customer acceptance and passing happy/sad CI scenarios. No due date is recorded until the team confirms the current submission deadline.
 
+## Kanban and ownership
+
+Use the [Kanban board](https://github.com/users/Nuthong/projects/2/views/1) to track flow and [PM Backlog](https://github.com/users/Nuthong/projects/2/views/2) for issue owners, points and rank. The six story cards start in Icebox pending customer proxy confirmation. Set the issue assignee after the team agrees who will implement that story.
+
+| Work item | Owner / reviewer | Completion evidence |
+| --- | --- | --- |
+| Six Lo-Fi storyboards and links | North prepared the drawings; pair checks the issue links. | Six storyboards on main and linked from issues #2–#7. |
+| US04 domain scenarios | Nuthong opened PR #9; pair reviews the evidence. | PR #9 merged and both checks passed. UI navigation and customer acceptance are separate. |
+| PM board and risk tracking | nanthakornamphanan coordinates; Nuthong reviews PR #10. | Six cards with estimates and rank; risk scores reviewed by the pair. |
+| Customer proxy decisions | Nuthong and nanthakornamphanan. | Record who confirmed each story, when, what was agreed, and the evidence link. |
+| README and AI log | Proposed: Nuthong prepares; nanthakornamphanan reviews. | README links work and CI, includes references and records actual velocity. |
+| Cross-team review and presentation | Both partners; confirm who leads each part. | Review notes, follow-up actions, and presentation materials. |
+
 ## Responsibilities and evidence
 
 | Item | State / evidence |
 | --- | --- |
 | Story owner and due date | Assign per story after the team confirms who is implementing it and the deadline. |
-| Storyboards 01–06 | North is preparing the drawings. Add links to the final drawings when available. [Existing L3 filter Lo-Fi](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/lofi/rp-filter.jpg). |
+| Storyboards 01–06 | North prepared the drawings. [All six images](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are on main and linked from Issues #2–#7. |
 | Customer proxy | Our Assignment 1 pair serves as the customer proxy (Nuthong and nanthakornamphanan). Record which partner confirmed each story and its priority, the date, and an evidence link. Record final acceptance separately after reviewing the delivered story. |
 | Happy and sad scenarios | [Filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_filter.feature) and [sort](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_sort.feature) and [movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/src/test/resources/features/movie_details.feature) are on main. [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) merged with two passing checks. [Six Lo-Fi storyboards](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/tree/main/docs/lofi) are linked from their respective issues. |
 | Repo and CI | [Repository](https://github.com/Nuthong/Assignment_1-6810301003-6810301037), [A1 PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1), [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions), and [A1 critique](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/blob/main/docs/A1.md). |
@@ -39,12 +52,15 @@ Icebox → Backlog once the customer proxy confirms the story and the team estim
 
 ## Risk register
 
-| Risk | Probability | Impact | Mitigation |
-| --- | --- | --- | --- |
-| Customer proxy feedback arrives late | Medium | High | Ask for a decision on the six stories early and record which stories were confirmed. |
-| Storyboards and acceptance criteria diverge | Medium | Medium | Review the same US01–US06 IDs across drawings, Issues and tests. |
-| Third feature or CI is incomplete | Medium | High | Pick the third story early, add both scenarios, and verify the CI run before review. |
-| Cross-team review slips | Medium | High | Agree on a time and share the repo, board and storyboard links in advance. |
+Proposed scoring for team review: likelihood and impact each use 1 (low), 2 (medium), or 3 (high). Score = likelihood × impact. Scores 1–2 are low, 3–4 medium, and 6–9 high.
+
+| Risk | Likelihood | Impact | Score | Proposed owner | Mitigation / trigger |
+| --- | ---: | ---: | ---: | --- | --- |
+| Customer proxy confirmation is delayed | 3 | 3 | **9 — High** | Both partners | Confirm the six stories and rank, and record the decision before moving cards to Backlog. |
+| Cross-team review or presentation preparation slips | 2 | 3 | **6 — High** | Both partners | Agree on a review slot and share the repo, board, and storyboards before the meeting. |
+| CI regresses after a later change | 2 | 3 | **6 — High** | PR author and reviewer | Run verify and check the latest commit's CI before merging. PR #9 already passed. |
+| Storyboards and acceptance criteria diverge | 2 | 2 | **4 — Medium** | North and the pair | Compare each issue with its storyboard; record domain and UI coverage separately. |
+| A reviewer cannot access the board | 1 | 3 | **3 — Medium** | Nuthong | Ask the reviewer to open the linked team board before the review. |
 
 ## References and AI use
 
