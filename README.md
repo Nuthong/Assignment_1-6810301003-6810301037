@@ -1,73 +1,69 @@
-# Rotten Potatoes (310-2205 วิศวกรรมซอฟต์แวร์ 2/2569)
+# Rotten Potatoes — Iteration 0
 
-Template repository for Lab L1 (310-2205 Software Engineering, semester 2/2569).
+[![CI](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions/workflows/ci.yml)
 
-![CI](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions/workflows/ci.yml/badge.svg)
+วิชา 310-2205 Software Engineering • ผู้ดูแล Repository นี้ [Nuthong](https://github.com/Nuthong) และ [nanthakornamphanan](https://github.com/nanthakornamphanan)
 
-แก้ `<you>/<repo>` ในบรรทัดบนเป็นชื่อ GitHub และชื่อ repository ของคุณ
-(Replace `<you>/<repo>` above with your GitHub user and repository name.)
+## เป้าหมายและขอบเขต
 
-## เริ่มที่นี่ (Start here)
+Rotten Potatoes ช่วยผู้ชมเลือกภาพยนตร์จากเรต ชื่อ และปีฉาย โจทย์ตั้งต้นคือผู้ปกครองต้องเปิดดูหนังทีละเรื่องเพื่อหาเรตที่เหมาะกับลูก จึงเสนอให้กรองได้จากหน้ารายการ
 
-1. เข้าสู่ระบบ GitHub แล้วกดปุ่ม **Use this template** ด้านขวาบน เลือก **Create a new repository**
-2. Owner = บัญชีของคุณ, Repository name = `rottenpotatoes-<รหัสนักศึกษา>`, Public, ไม่ติ๊ก Include all branches แล้วกด **Create repository from template**
-3. เปิด IntelliJ IDEA กด **Clone Repository**, เลือก GitHub ด้านซ้าย, เลือก repository ใหม่ของคุณ, กด Clone แล้วกด **Trust Project**
-4. เปิด Terminal ใน IntelliJ แล้วรัน `./mvnw -B verify` (Windows: `mvnw.cmd -B verify`) ต้องจบด้วย `BUILD SUCCESS`
-5. ทำ Lab L1 ตามสไลด์ แล้วกรอก `docs/L1.md`
+[โจทย์ตั้งต้นและคำถามสำหรับลูกค้า](docs/intent/movie-filter.md) เป็นร่างสำหรับหารือ การยืนยันความต้องการและลำดับงานจาก Customer Proxy ยังอยู่ระหว่างติดตาม
 
-(Sign in, use this template to create `rottenpotatoes-<student id>` under your own account, clone it in IntelliJ IDEA, run `./mvnw -B verify`, then follow the L1 slides.)
+## User Stories และ Lo-Fi Storyboards
 
-## วิธี build
+แต่ละ Issue มีเกณฑ์ยอมรับและตัวอย่างผลที่คาดหวัง คอลัมน์ Points และ Rank เป็นค่าที่เสนอให้ทบทวนร่วมกัน
 
-How to build. Requires JDK 25 (check with `java -version`).
+| Story และ Acceptance Criteria | Points | Rank | Storyboard |
+|---|---:|---:|---|
+| [US01 – Filter by rating](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/2) | 2 | 1 | [ภาพ US01](docs/lofi/rp-filter-by-rating.jpg) |
+| [US02 – Sort newest first](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/3) | 2 | 2 | [ภาพ US02](docs/lofi/rp-sort-newest.jpg) |
+| [US03 – Search by part of a title](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/4) | 3 | 4 | [ภาพ US03](docs/lofi/rp-search-title.jpg) |
+| [US04 – View movie details](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5) | 2 | 5 | [ภาพ US04](docs/lofi/rp-movie-details.jpg) |
+| [US05 – Filter by release year](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/6) | 3 | 6 | [ภาพ US05](docs/lofi/rp-filter-year.jpg) |
+| [US06 – Clear rating filter](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/7) | 1 | 3 | [ภาพ US06](docs/lofi/rp-clear-filter.jpg) |
 
-```bash
-./mvnw -B verify      # macOS / Linux
-mvnw.cmd -B verify    # Windows
-```
+ขอบเขตที่เสนอรวม 13 points ห้าอันดับแรกคือ US01 → US02 → US06 → US03 → US04 รวม 10 points
 
-## โครงสร้าง
+**Confirmed Velocity:** 0 points
 
-Project structure.
+นับเฉพาะ Story ที่ Customer Proxy ตรวจรับเป็น Accepted และผ่านทั้ง Happy Path และ Sad Path ใน CI แล้วเท่านั้น
 
-```
-.devcontainer/devcontainer.json   ตั้งค่า Dev Container / Codespaces (JDK 25)
-.github/workflows/ci.yml          CI: build + test + coverage ทุกครั้งที่ push
-.mvn/wrapper/, mvnw, mvnw.cmd     Maven Wrapper (ไม่ต้องติดตั้ง Maven เอง)
-docs/L1.md                        lab passport ของ L1 ที่ต้องกรอก
-docs/AI_LOG.md                    บันทึกการใช้ AI
-pom.xml                           ไฟล์ build: Java 25, Spring Boot 4.1.2, JaCoCo, Checkstyle
-src/main/java/.../Greeting.java   class ตัวอย่างให้ build เขียวตั้งแต่วันแรก
-src/test/java/.../GreetingTest.java  test ตัวอย่าง (JUnit 6 + AssertJ)
-```
+## แผนและความเสี่ยง
 
-## L1 checklist
+- [PM Backlog](https://github.com/users/Nuthong/projects/2/views/2) และ [Project Board](https://github.com/users/Nuthong/projects/2/views/1) เปิดสำหรับผู้ที่เจ้าของ Project ให้สิทธิ์
+- [แผนงานและ Risk Register](docs/PM-A1.md)
+- ความเสี่ยงที่ติดตาม ได้แก่ การยืนยันจากลูกค้าล่าช้า ภาพร่างคลาดจากเกณฑ์ยอมรับ และผล CI หลังรวมงาน ทีมตรวจด้วยการเทียบ Issue กับภาพและเปิดผลรันของ commit ที่ส่ง
 
-Lab L1 checklist.
+## สรุปงานและหลักฐานการทดสอบ
 
-- [ ] build เขียว: `./mvnw -B verify` ผ่านบนเครื่องของคุณ (build is green)
-- [ ] commit แดง: เพิ่ม `FizzBuzzTest` แล้ว commit ตอนที่ test ยังไม่ผ่าน (red commit)
-- [ ] commit เขียว: เขียน `FizzBuzz` ให้ test ผ่าน แล้ว commit (green commit)
-- [ ] push แล้ว CI เขียวบน GitHub (push and CI is green)
-- [ ] กรอก `docs/L1.md` ครบ (lab passport filled in)
+จัดทำ 6 User Stories และภาพร่าง 6 ชุด ใช้ Cucumber ทดสอบพฤติกรรมของคลาสโดเมน ตรวจทั้งกรณีพบและไม่พบข้อมูล การทดสอบระดับนี้ยังไม่ครอบคลุมการกดปุ่มบนหน้าเว็บ
 
-## ที่มาของเครื่องมือ
-
-Where the tools come from. ทุกรายการดาวน์โหลดจากผู้พัฒนาโดยตรงผ่าน HTTPS (checked 6 Nov 2026).
-
-| เครื่องมือ (tool) | ผู้ดูแล (maintainer) | แหล่ง (source) |
+| งาน | หลักฐาน | พฤติกรรมที่ตรวจ |
 |---|---|---|
-| JDK 25 Eclipse Temurin | Eclipse Adoptium | adoptium.net; Windows `winget install EclipseAdoptium.Temurin.25.JDK`; macOS `brew install --cask temurin@25` |
-| Git | Git project, Git for Windows | git-scm.com (macOS: Xcode Command Line Tools) |
-| IntelliJ IDEA (free, unified since 2025.3) | JetBrains | jetbrains.com/idea |
-| Apache Maven 3.9.11 | Apache Software Foundation | `mvnw` downloads it from repo.maven.apache.org and checks the SHA-256 pinned in `.mvn/wrapper/maven-wrapper.properties` |
-| Spring Boot 4.1.2, JUnit 6.0.3, AssertJ 3.27.7, Mockito 5.23.0, JaCoCo 0.8.14, maven-checkstyle-plugin 3.6.0 | Spring team (Broadcom), JUnit, AssertJ, Mockito, EclEmma, Apache Maven, Checkstyle | Maven Central, versions from the Spring Boot BOM (`./mvnw dependency:tree`) |
-| GitHub Actions `actions/checkout@v7`, `actions/setup-java@v6`, `actions/upload-artifact@v7` | GitHub | github.com/actions |
-| Dev container `mcr.microsoft.com/devcontainers/java:25`; VS Code extensions Extension Pack for Java (Microsoft), Spring Boot Tools (VMware), Cucumber (Cucumber) | Microsoft, VMware, Cucumber | mcr.microsoft.com, marketplace.visualstudio.com |
+| US01 | [Movie Filter](src/test/resources/features/movie_filter.feature) | กรองตามเรตและกรณีไม่มีหนังตรงเรต |
+| US02 | [Movie Sort](src/test/resources/features/movie_sort.feature) | เรียงใหม่สุดก่อนและเรียงจากรายการว่าง |
+| US04 | [Movie Details](src/test/resources/features/movie_details.feature) | ค้น Alien แล้วตรวจชื่อ เรต ปีฉาย และค้น Avatar แล้วไม่พบ |
 
-ถ้าเพิ่ม dependency ใหม่ ให้ตรวจผู้ดูแลและแหล่งแบบเดียวกัน แล้วบันทึกใน `docs/L1.md` (Before adding a dependency, check its maintainer and source the same way and record it.)
+[PR #1](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/1) เพิ่ม findByRating ที่คงลำดับเดิมของแค็ตตาล็อก • [ใบวิจารณ์ A1](docs/A1.md) • [PR #8 ภาพร่าง](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/8)
+รวม US04 ผ่าน [PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9) และยังต้องตรวจปุ่ม Back to movies ใน [Issue #5](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/issues/5)
 
-## นโยบาย AI ขั้น R0
+## วิธีตรวจในเครื่อง
 
-AI policy, level R0: ถามให้ AI อธิบายได้ แต่ห้ามวางcode หรือ test ที่ AI เขียนให้ และให้เขียนบรรทัด `AI used for: … / none` ใน `docs/L1.md`
-(Ask AI to explain, never paste AI-written code or tests; record it in the `AI used for:` line.)
+ใช้ JDK 25 เปิด Terminal จากโฟลเดอร์ที่มี pom.xml
+
+- Windows PowerShell
+    - `.\mvnw.cmd -B verify`
+- macOS / Linux
+    - `./mvnw -B verify`
+
+ตรวจจำนวนเทสต์ที่รันจริง Failures และ Errors ต้องเป็น 0 ตรวจ coverage และ Checkstyle ใน log ด้วย เทียบ commit ที่รันกับ [GitHub Actions](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/actions)
+
+## การใช้ AI
+
+ใช้ ChatGPT ช่วยร่างงาน A1 และแผนการจัดการ ใช้ Codex ช่วยตรวจรูปแบบโค้ด US04 และจัดทำเอกสาร ดู [AI_LOG](docs/AI_LOG.md) และ [การเปลี่ยนแปลงใน PR #9](https://github.com/Nuthong/Assignment_1-6810301003-6810301037/pull/9/files)
+
+## เอกสารอ้างอิง
+
+1. Cucumber. [Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — โครงสร้าง Feature, Scenario และ Given / When / Then ที่ใช้กำหนดพฤติกรรม
+2. GitHub Docs. [About continuous integration](https://docs.github.com/en/actions/get-started/continuous-integration) — แนวคิดการตรวจการเปลี่ยนแปลงด้วยการ build และ test อัตโนมัติ
